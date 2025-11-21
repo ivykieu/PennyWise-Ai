@@ -1,0 +1,5 @@
+{
+  "name": "PennyWise AI",
+  "description": "A smart personal finance tracker that uses Gemini AI to parse natural language transaction inputs, helping you balance income and expenses effortlessly.",
+  "requestFramePermissions": []
+}
